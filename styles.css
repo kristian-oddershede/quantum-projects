@@ -71,11 +71,10 @@ main {
 
 .card-img {
     width: 100%;
-    aspect-ratio: 1 / 1;
     object-fit: cover;
     object-position: center;
-    border-radius: 8px;
-    margin-bottom: 20px;
+    border-radius: 6px;
+    margin-bottom: 10px;
 }
 
 .category {
